@@ -1,7 +1,9 @@
 <div align="center">
-  <h1>🤖 Hi, I'm Julien Dubuc!</h1>
+  <h1>🤖 Hi, I'm Julien Dubuc! </h1> 
   <p><i>Engineering Student @ SeaTech | Mechatronics, Robotics & Embedded AI</i></p>
-
+<a href="https://linkedin.com/in/julien-dubuc14" target="_blank">
+    <img width="80" height="80" alt="btn-linkedin" src="https://github.com/user-attachments/assets/ed27419a-cc53-4a0f-afdc-1551b578626a" />
+  </a>
   <br>
 
   <a href="https://julien-dubuc.github.io/portfolio/" target="_blank">
@@ -9,9 +11,6 @@
   </a>
   <a href="https://julien-dubuc.github.io/bibliotheque/" target="_blank">
     <img width="380" height="92" alt="btn-bibliotheque" src="https://github.com/user-attachments/assets/b7148130-52c6-4e0a-8343-fc8ffaecc630" />
-  </a>
-  <a href="https://linkedin.com/in/julien-dubuc14" target="_blank">
-    <img width="92" height="92" alt="btn-linkedin" src="https://github.com/user-attachments/assets/ed27419a-cc53-4a0f-afdc-1551b578626a" />
   </a>
 </div>
 ---
