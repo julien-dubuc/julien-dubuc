@@ -1,75 +1,70 @@
 <div align="center">
-  <h1>🤖 Hi, I'm Julien Dubuc! </h1> 
-  <p><i>Engineering Student @ SeaTech | Mechatronics, Robotics & Embedded AI</i></p>
-<a href="https://linkedin.com/in/julien-dubuc14" target="_blank">
-    <img width="80" height="80" alt="btn-linkedin" src="https://github.com/user-attachments/assets/ed27419a-cc53-4a0f-afdc-1551b578626a" />
-  </a>
-  <br>
+  <h1>🤖 Hi, I'm Julien Dubuc!</h1>
+  <p><b>Mechatronics &amp; Robotics Engineering Student @ SeaTech · Master RISE (Intelligent Robotics &amp; Embedded Systems)</b><br><i>Humanoid locomotion · Embedded AI · Computer vision · Control · ROS · Toulon, France</i></p>
 
-  <a href="https://julien-dubuc.github.io/portfolio/" target="_blank">
-    <img width="380" height="92" alt="btn-portfolio" src="https://github.com/user-attachments/assets/eab351a4-05a0-4784-84e9-6fa4191be9fc" />
-  </a>
-  <a href="https://julien-dubuc.github.io/bibliotheque/" target="_blank">
-    <img width="380" height="92" alt="btn-bibliotheque" src="https://github.com/user-attachments/assets/b7148130-52c6-4e0a-8343-fc8ffaecc630" />
-  </a>
+  <a href="https://julien-dubuc.github.io/portfolio/" target="_blank"><img width="300" height="80" alt="Portfolio of Julien Dubuc - robotics and embedded AI projects" src="https://github.com/user-attachments/assets/770a5414-7dbf-42e4-9b2a-bae15eb3b5fa"></a>&nbsp;<a href="https://linkedin.com/in/julien-dubuc14" target="_blank"><img width="80" height="80" alt="Julien Dubuc on LinkedIn" src="https://github.com/user-attachments/assets/ed27419a-cc53-4a0f-afdc-1551b578626a"></a>&nbsp;<a href="https://julien-dubuc.github.io/bibliotheque/" target="_blank"><img width="80" height="80" alt="Julien Dubuc's library - books read and summarized" src="https://github.com/user-attachments/assets/eff97a1b-96dd-4e9d-b16c-ef8ac95791d2"></a>
 </div>
 
 ---
 
 ### 👨‍💻 About Me
-I am an engineering student at **SeaTech**, passionate about the intersection of software and hardware. I thrive on complex challenges. From developing Python algorithms for AI to designing embedded C/ROS systems, I am driven by the process of turning a complex idea into a functional, intelligent machine.
+I am an engineering student at **SeaTech**, passionate about the intersection of software and hardware. I thrive on complex challenges.
 
 - 🔭 **Current Focus:** Mechatronics, Robotics, and Embedded AI.
 - 🎯 **Looking for:** Internships or opportunities to apply my skills in real-world environments.
+- 🌍 **Languages:** French (native) · English (fluent)
 
 ---
 
+<a name="hackathon"></a>
 ### 🏆 Winners of the Humanoid Defense Robot Hackathon (Navigation & Mobility), Adopt AI 2026, Grand Palais
 
 <div align="center">
-  <a href="https://www.linkedin.com/company/robot-club-toulon/" target="_blank">
-    <img width="100" height="100" alt="rct-logo" src="https://github.com/user-attachments/assets/f13f2c72-9748-42b7-b60c-3a3d563c1836" />
-  </a>
+  <a href="https://www.linkedin.com/company/robot-club-toulon/" target="_blank"><img width="90" height="90" alt="Robot Club Toulon (RCT) logo" src="https://github.com/user-attachments/assets/f13f2c72-9748-42b7-b60c-3a3d563c1836"></a>
   <br><br>
-  <img width="950" height="800" alt="hackathon-adopt-ai-2026" src="https://github.com/user-attachments/assets/46961409-eaa6-4ad2-9076-74a260baadff" />
+  <img width="720" alt="Robot Club Toulon team, winners of the Adopt AI 2026 Humanoid Defense Robot Hackathon at the Grand Palais in Paris" src="https://github.com/user-attachments/assets/46961409-eaa6-4ad2-9076-74a260baadff">
   <br>
   <sub><i>The Robot Club Toulon team at the Grand Palais, December 4, 2026.</i></sub>
 </div>
 
 <br>
 
-Three intense days (December 2–4) working day and night with the team to tackle a major challenge: **reducing human risk in hostile and unknown environments through sovereign intelligence for robots.**
+Three days (December 2–4) of day-and-night work on one challenge: **reducing human risk in hostile and unknown environments through sovereign intelligence for robots.**
 
-We developed and tested several technical building blocks:
+- **Locomotion & mobility:** reinforcement learning in simulation (Isaac Lab and MuJoCo, sim-to-real transfer) for the **Unitree G1 EDU** humanoid: crawling, walking on all fours, getting back up, and moving while crouched.
+- **Mapping & multi-robot cooperation:** autonomous, GPS-denied mapping of the Grand Palais with the humanoid and the **Go2-W** quadruped carrying a tethered drone (onboard Lidar and visual-inertial odometry, using the club's algorithms).
+- **Vision for the final:** a single robust locomotion policy for the humanoid, paired with a foot and hand pose planner, all supervised in natural language.
 
-- **Locomotion & mobility:** simulation training (Isaac Lab and MuJoCo, for sim-to-real transfer) for the **G1 EDU** humanoid robot: crawling, walking on all fours, getting back up, and moving while crouched.
-- **Mapping & multi-robot cooperation:** using the club's algorithms (onboard Lidar and visual-inertial odometry, GPS-denied), autonomous mapping of the Grand Palais with the humanoid and the **Go2-W** quadruped robot equipped with a tethered drone.
-- **Our vision for the final:** a single, robust locomotion policy for the humanoid paired with a foot and hand pose planner, all supervised in natural language.
+**My contribution:** locomotion training, hardware and robot setup, and testing on the humanoid and quadruped. I also shot the photos and videos for the pitch to military personnel, executives, and defense stakeholders.
 
-**My contribution:** locomotion training, hardware and robot setup, and testing on the humanoid and quadruped. I also shot the photos and videos for the pitch aimed at military personnel, executives, and defense stakeholders.
+We received the award on Adopt AI's CEO Stage from [Catherine Vautrin](https://www.linkedin.com/in/catherine-vautrin-75b970168/), Minister of the Armed Forces and Veterans Affairs, after exchanging with the [Defence Innovation Agency](https://www.linkedin.com/company/agence-de-l-innovation-de-d%C3%A9fense/) (AID), the [French Navy](https://www.linkedin.com/company/marine-nationale/), [NAVAL GROUP](https://www.linkedin.com/company/naval-group/), the [Paris Fire Brigade](https://www.linkedin.com/company/pompiers-paris/) and other stakeholders about their operational needs.
 
-The hackathon was also a great opportunity to speak directly with key stakeholders to understand their operational needs and present our work: a big thank you to [Innov8 Group](https://www.linkedin.com/company/innov8-group-technology-solution-provider/), the [Defence Innovation Agency](https://www.linkedin.com/company/agence-de-l-innovation-de-d%C3%A9fense/) (AID), the [French Navy](https://www.linkedin.com/company/marine-nationale/) (*Marine Nationale*), *Battle Lab Terre*, [NAVAL GROUP](https://www.linkedin.com/company/naval-group/), the [Cercle de l'Arbalète](https://www.linkedin.com/in/cercle-de-l-arbal%C3%A8te-4b1770453/), the [Paris Fire Brigade (BSPP)](https://www.linkedin.com/company/pompiers-paris/), and all the other organizations present.
+**Team:** [Margaux Walter](https://www.linkedin.com/in/margaux-walter-263a67208/), [Tanguy Kergourlay](https://www.linkedin.com/in/tanguy-kergourlay/), [Timm Claverie](https://www.linkedin.com/in/timm-claverie-47538a385/), [Marin Dhainaut](https://www.linkedin.com/in/marin-dhainaut/), [Charline Gauthey](https://www.linkedin.com/in/charline-j-m-gauthey/) · mentor [Valentin Gies](https://www.linkedin.com/in/valentin-gies-6587b/) · advisor [Thierry Soriano](https://www.linkedin.com/in/thierry-soriano-22789a42/). Representing [Robot Club Toulon](https://www.linkedin.com/company/robot-club-toulon/), the [University of Toulon](https://www.linkedin.com/school/univtoulon/) and [SeaTech](https://www.linkedin.com/school/seatech-ecole-d'ing%C3%A9nieurs/).
 
-We had the honor of taking the stage at Adopt AI's CEO Stage to receive our award from [Catherine Vautrin](https://www.linkedin.com/in/catherine-vautrin-75b970168/), Minister of the Armed Forces and Veterans Affairs.
+---
 
-A huge shoutout to the entire team that never gave up: [Margaux WALTER](https://www.linkedin.com/in/margaux-walter-263a67208/), [Tanguy Kergourlay](https://www.linkedin.com/in/tanguy-kergourlay/), [Timm Claverie](https://www.linkedin.com/in/timm-claverie-47538a385/), [Marin Dhainaut](https://www.linkedin.com/in/marin-dhainaut/), and [Charline Gauthey](https://www.linkedin.com/in/charline-j-m-gauthey/). Thanks to our mentor [Valentin Gies](https://www.linkedin.com/in/valentin-gies-6587b/) and our advisor [Thierry Soriano](https://www.linkedin.com/in/thierry-soriano-22789a42/) for their support and valuable advice. Thanks to [Adopt AI HACKATHONS](https://www.linkedin.com/company/adoptaihackathon/) for organizing this hackathon and the event in such an iconic venue.
+### 🎓 Education
 
-Very proud to have represented [Robot Club Toulon](https://www.linkedin.com/company/robot-club-toulon/) (RCT), the [University of Toulon](https://www.linkedin.com/school/univtoulon/), and [SeaTech Engineering School](https://www.linkedin.com/school/seatech-ecole-d'ing%C3%A9nieurs/).
+| Years | Degree |
+| :--- | :--- |
+| **2024 – 2027** | **SeaTech Engineering School** · Mechatronic and Robotic Systems (SYSMER)<br><sub>Land, marine and underwater robotics, electronics, control, computer science, CAD. Innovation track: entrepreneurial project, team supervision, marketing.</sub> |
+| **2026 – 2027** | **Master RISE, double degree** · University of Toulon<br><sub>Intelligent Robotics and Embedded Systems: mechanics and robotics, control, artificial intelligence, embedded systems.</sub> |
 
 ---
 
 ### 🚀 Engineering Projects
 
-#### 🦾 [Sensorized Compliant Gripper](https://github.com/julien-dubuc/Compliant-Gripper-Etextiles)
+#### 🦾 [Sensorized Compliant Gripper · Research Internship at Tyndall National Institute](https://github.com/julien-dubuc/Compliant-Gripper-Etextiles)
+<sub>📍 <b>Tyndall National Institute</b>, Cork, Ireland · MicroNano Systems / WSN group · Soft robotic gripper with self-locking mechanism and e-textile tactile sensors</sub>
 
 <video src="https://github.com/user-attachments/assets/0fb9064f-4c5a-48e0-bed2-30afb5b9e9d7" width="600" controls="controls"></video>
 
-* **Tech Stack:** `Soft Robotics`, `CAD (Onshape)`, `3D Printing`, `SimScale (FEA)`, `Arduino`, `E-textiles`
+* **Tech Stack:** `Soft Robotics`, `Compliant Mechanisms`, `CAD (Onshape)`, `3D Printing`, `SimScale (FEA)`, `Arduino`, `E-textiles`, `Tactile Sensing`, `OptiTrack`, `MATLAB`
 * 🎯 **Challenge:** Traditional industrial grippers struggle with fragile objects due to their rigidity and high energy consumption. Previous soft gripper designs in the lab used springs, which caused violent releases and wasted energy.
 * 🛠️ **Solution:** Designed and 3D-printed a low-cost, soft gripper. Developed a passive self-locking system using a worm screw to allow controlled release. Optimized the finger geometry to fix mechanical buckling using SimScale FEA. Characterized and integrated embroidered e-textile sensors on the fingers to provide tactile feedback.
 * 📈 **Impact:** Achieved safe grasping and held objects without consuming continuous power (zero watts). Reached a 100% detection success rate on fragile objects and reduced the manufacturing cost to 1.35 € with only 2 printed parts. The system was successfully validated using an OptiTrack motion capture system and integrated onto a robotic arm.
 
-#### 🌊 [AI-Powered 3D Tracking for ROV](https://github.com/Projet-BlueROV-Seatech)
+#### 🌊 [AI-Powered 3D Tracking for BlueROV](https://github.com/Projet-BlueROV-Seatech)
 
 <video src="https://github.com/user-attachments/assets/732c6a01-8a03-44a0-8646-d0f07517a89c" width="600" controls="controls"></video>
 
@@ -132,7 +127,14 @@ Very proud to have represented [Robot Club Toulon](https://www.linkedin.com/comp
 * 🛠️ **Solution:** Coded a Hexapawn game engine in Python and implemented a reinforcement learning algorithm. The AI systematically recorded winning states and pruned losing branches over multiple iterations.
 * 📈 **Impact:** Achieved a model capable of perfect play. Successfully scaled the board size and generated a complete game tree for instant win-state calculation.
 
-> 🌐 *Explore my other projects (Image Processing, Breakwaters Simulation, Business Strategy) directly on my [Interactive Portfolio](https://julien-dubuc.github.io/portfolio/).*
+<br>
+
+<div align="center">
+  <b>🌐 Want to see more?</b><br>
+  <sub>Image processing, breakwaters simulation, ABS/EBD modelling, motor control, business strategy and more are on my interactive portfolio.</sub>
+  <br><br>
+  <a href="https://julien-dubuc.github.io/portfolio/" target="_blank"><img width="300" height="80" alt="See all projects on Julien Dubuc's portfolio" src="assets/btn-portfolio.svg"></a>
+</div>
 
 ---
 
@@ -140,30 +142,17 @@ Very proud to have represented [Robot Club Toulon](https://www.linkedin.com/comp
 
 | Category | Tools | Used in |
 | :--- | :--- | :--- |
-| **💻 Programming** | `Python` `C / C++` `Java` `Arduino IDE` | [AI-Powered 3D Tracking for BlueROV](https://julien-dubuc.github.io/portfolio/projects/bluerov-tracking/), [Autonomous Mobile Robot Control](https://julien-dubuc.github.io/portfolio/projects/embedded-robot/), [AI for Hexapawn](https://julien-dubuc.github.io/portfolio/projects/hexapawn/) |
-| **🤖 Robotics & Simulation** | `ROS` `Gazebo` `MATLAB / Simulink` `LabVIEW` `Isaac Sim` `Isaac Lab` `MuJoCo` | [TurtleBot Autonomous Navigation](https://julien-dubuc.github.io/portfolio/projects/turtlebot/), [Vehicle Dynamics Simulator](https://julien-dubuc.github.io/portfolio/projects/vehicle-simulator/), [ABS and EBD System](https://julien-dubuc.github.io/portfolio/projects/abs/), [Motor Control: DC and Synchronous Machines](https://julien-dubuc.github.io/portfolio/projects/mcc/) |
-| **👁️ Vision & Motion capture** | `OpenCV` `YOLOv8 training` `3D triangulation` `OptiTrack` `Qualisys` | [AI-Powered 3D Tracking for BlueROV](https://julien-dubuc.github.io/portfolio/projects/bluerov-tracking/), [Sensorized Compliant Gripper](https://julien-dubuc.github.io/portfolio/projects/compliant-gripper/) |
-| **🔌 Embedded Systems** | `MPLAB X` `Microchip ADC / timers / interrupts` | [Autonomous Mobile Robot Control](https://julien-dubuc.github.io/portfolio/projects/embedded-robot/) |
-| **🛠️ CAD, FEA & Fabrication** | `Onshape` `SolidWorks` `SimScale (FEA)` `PrusaSlicer (3D printing)` | [Sensorized Compliant Gripper](https://julien-dubuc.github.io/portfolio/projects/compliant-gripper/) |
-| **📋 Tools & Project work** | `Git / GitHub` `LaTeX` `Google Workspace` `Microsoft Office` `Gantt, RACI` `Canva` `Inkscape` | [Sensorized Compliant Gripper](https://julien-dubuc.github.io/portfolio/projects/compliant-gripper/), [Floating & Underwater Breakwaters](https://julien-dubuc.github.io/portfolio/projects/breakwaters/) |
-
-<br>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/ROS-22304E?style=for-the-badge&logo=ros&logoColor=white" alt="ROS" />
-  <img src="https://img.shields.io/badge/MATLAB-e26b0a?style=for-the-badge&logo=mathworks&logoColor=white" alt="MATLAB" />
-  <img src="https://img.shields.io/badge/SolidWorks-E32227?style=for-the-badge&logo=solidworks&logoColor=white" alt="SolidWorks" />
-</p>
+| 💻 **Programming** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![C/C++](https://img.shields.io/badge/C%2FC%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Arduino](https://img.shields.io/badge/Arduino-00878F?style=flat-square&logo=arduino&logoColor=white) | [3D Tracking for BlueROV](https://julien-dubuc.github.io/portfolio/projects/bluerov-tracking/), [Autonomous Mobile Robot](https://julien-dubuc.github.io/portfolio/projects/embedded-robot/), [Hexapawn AI](https://julien-dubuc.github.io/portfolio/projects/hexapawn/) |
+| 🤖 **Robotics & Simulation** | ![ROS](https://img.shields.io/badge/ROS-22314E?style=flat-square&logo=ros&logoColor=white) ![Gazebo](https://img.shields.io/badge/Gazebo-F58113?style=flat-square&logoColor=white) ![MATLAB / Simulink](https://img.shields.io/badge/MATLAB%20%2F%20Simulink-E16737?style=flat-square&logoColor=white) ![LabVIEW](https://img.shields.io/badge/LabVIEW-FFDB00?style=flat-square&logoColor=black) ![Isaac Sim / Isaac Lab](https://img.shields.io/badge/Isaac%20Sim%20%2F%20Isaac%20Lab-76B900?style=flat-square&logo=nvidia&logoColor=white) ![MuJoCo](https://img.shields.io/badge/MuJoCo-2A6FDB?style=flat-square&logoColor=white) | [Humanoid Defense Hackathon](#hackathon), [TurtleBot Navigation](https://julien-dubuc.github.io/portfolio/projects/turtlebot/), [Vehicle Dynamics Simulator](https://julien-dubuc.github.io/portfolio/projects/vehicle-simulator/), [ABS & EBD](https://julien-dubuc.github.io/portfolio/projects/abs/), [DC & Synchronous Motor Control](https://julien-dubuc.github.io/portfolio/projects/mcc/) |
+| 👁️ **Vision & Motion Capture** | ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white) ![YOLOv8](https://img.shields.io/badge/YOLOv8%20training-111F68?style=flat-square&logoColor=white) ![3D triangulation](https://img.shields.io/badge/3D%20triangulation-4B5563?style=flat-square) ![OptiTrack](https://img.shields.io/badge/OptiTrack-1F2937?style=flat-square) ![Qualisys](https://img.shields.io/badge/Qualisys-0F4C81?style=flat-square) | [3D Tracking for BlueROV](https://julien-dubuc.github.io/portfolio/projects/bluerov-tracking/), [Compliant Gripper](https://julien-dubuc.github.io/portfolio/projects/compliant-gripper/) |
+| 🔌 **Embedded Systems** | ![MPLAB X](https://img.shields.io/badge/MPLAB%20X-EE2223?style=flat-square&logoColor=white) ![Microchip](https://img.shields.io/badge/ADC%20%7C%20Timers%20%7C%20Interrupts-6B7280?style=flat-square) | [Autonomous Mobile Robot](https://julien-dubuc.github.io/portfolio/projects/embedded-robot/) |
+| 📐 **CAD, FEA & Fabrication** | ![Onshape](https://img.shields.io/badge/Onshape-0A68FF?style=flat-square&logo=onshape&logoColor=white) ![SolidWorks](https://img.shields.io/badge/SolidWorks-E32227?style=flat-square&logoColor=white) ![SimScale](https://img.shields.io/badge/SimScale%20(FEA)-0D9488?style=flat-square&logoColor=white) ![PrusaSlicer](https://img.shields.io/badge/PrusaSlicer%20(3D%20printing)-FA6831?style=flat-square&logoColor=white) | [Compliant Gripper](https://julien-dubuc.github.io/portfolio/projects/compliant-gripper/) |
+| 📋 **Tools & Project Work** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=flat-square&logo=latex&logoColor=white) ![Google Workspace](https://img.shields.io/badge/Google%20Workspace-4285F4?style=flat-square&logo=google&logoColor=white) ![Microsoft Office](https://img.shields.io/badge/Microsoft%20Office-D83B01?style=flat-square&logoColor=white) ![Gantt, RACI](https://img.shields.io/badge/Gantt%20%7C%20RACI-374151?style=flat-square) ![Canva](https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logoColor=white) ![Inkscape](https://img.shields.io/badge/Inkscape-000000?style=flat-square&logo=inkscape&logoColor=white) | [Compliant Gripper](https://julien-dubuc.github.io/portfolio/projects/compliant-gripper/), [Floating & Underwater Breakwaters](https://julien-dubuc.github.io/portfolio/projects/breakwaters/) |
 
 ---
 
 ### 📈 GitHub Activity
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats-salesp07.vercel.app/api?username=julien-dubuc&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub Stats" />
-  <img height="180em" src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=julien-dubuc&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" />
+  <img height="170" alt="Julien Dubuc's most used programming languages on GitHub" src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=julien-dubuc&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&hide=html,css,javascript&langs_count=6">
 </div>
-
-
