@@ -10,7 +10,6 @@
   <a href="https://julien-dubuc.github.io/bibliotheque/" target="_blank">
     <img width="380" height="92" alt="btn-bibliotheque" src="https://github.com/user-attachments/assets/b7148130-52c6-4e0a-8343-fc8ffaecc630" />
   </a>
-  <br><br>
   <a href="https://linkedin.com/in/julien-dubuc14" target="_blank">
     <img width="92" height="92" alt="btn-linkedin" src="https://github.com/user-attachments/assets/ed27419a-cc53-4a0f-afdc-1551b578626a" />
   </a>
@@ -32,7 +31,7 @@ I am an engineering student at **SeaTech**, passionate about the intersection of
     <img width="100" height="100" alt="rct-logo" src="https://github.com/user-attachments/assets/f13f2c72-9748-42b7-b60c-3a3d563c1836" />
   </a>
   <br><br>
-  <img width="900" height="800" alt="hackathon-adopt-ai-2026" src="https://github.com/user-attachments/assets/46961409-eaa6-4ad2-9076-74a260baadff" />
+  <img width="950" height="800" alt="hackathon-adopt-ai-2026" src="https://github.com/user-attachments/assets/46961409-eaa6-4ad2-9076-74a260baadff" />
   <br>
   <sub><i>The Robot Club Toulon team at the Grand Palais, December 4, 2026.</i></sub>
 </div>
