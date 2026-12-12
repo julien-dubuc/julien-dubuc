@@ -2,17 +2,16 @@
   <h1>🤖 Hi, I'm Julien Dubuc!</h1>
   <p><b>Mechatronics &amp; Robotics Engineering Student @ SeaTech · Master RISE (Intelligent Robotics &amp; Embedded Systems)</b><br><i>Humanoid locomotion · Embedded AI · Computer vision · Control · ROS · Toulon, France</i></p>
 
-  <a href="https://julien-dubuc.github.io/portfolio/" target="_blank"><img width="300" height="80" alt="Portfolio of Julien Dubuc - robotics and embedded AI projects" src="https://github.com/user-attachments/assets/770a5414-7dbf-42e4-9b2a-bae15eb3b5fa"></a>&nbsp;<a href="https://linkedin.com/in/julien-dubuc14" target="_blank"><img width="80" height="80" alt="Julien Dubuc on LinkedIn" src="https://github.com/user-attachments/assets/ed27419a-cc53-4a0f-afdc-1551b578626a"></a>&nbsp;<a href="https://julien-dubuc.github.io/bibliotheque/" target="_blank"><img width="80" height="80" alt="Julien Dubuc's library - books read and summarized" src="https://github.com/user-attachments/assets/eff97a1b-96dd-4e9d-b16c-ef8ac95791d2"></a>
+  <a href="https://julien-dubuc.github.io/portfolio/" target="_blank"><img width="300" height="80" alt="Portfolio of Julien Dubuc - robotics and embedded AI projects" src="https://github.com/user-attachments/assets/9bdd69bd-5af5-4448-9660-8be04f05cc1a"></a>&nbsp;<a href="https://linkedin.com/in/julien-dubuc14" target="_blank"><img width="80" height="80" alt="Julien Dubuc on LinkedIn" src="https://github.com/user-attachments/assets/496a9353-1973-4057-ac68-4f21f80be743"></a>&nbsp;<a href="https://julien-dubuc.github.io/bibliotheque/" target="_blank"><img width="80" height="80" alt="Julien Dubuc's library - books read and summarized" src="https://github.com/user-attachments/assets/eff97a1b-96dd-4e9d-b16c-ef8ac95791d2"></a>
 </div>
 
 ---
 
 ### 👨‍💻 About Me
-I am an engineering student at **SeaTech**, passionate about the intersection of software and hardware. I thrive on complex challenges.
+Engineering student at **SeaTech** and in the **Master RISE** (University of Toulon). I build robots where software meets hardware: humanoid locomotion, embedded AI and computer vision.
 
-- 🔭 **Current Focus:** Mechatronics, Robotics, and Embedded AI.
-- 🎯 **Looking for:** Internships or opportunities to apply my skills in real-world environments.
-- 🌍 **Languages:** French (native) · English (fluent)
+- 🔭 **Focus:** Robotics · Reinforcement learning · Embedded systems · Computer vision
+- 🌍 **Languages:** French (native) · English (B2, TOEIC 920/990) · German (A2) · Chinese (A1)
 
 ---
 
@@ -25,6 +24,8 @@ I am an engineering student at **SeaTech**, passionate about the intersection of
   <img width="720" alt="Robot Club Toulon team, winners of the Adopt AI 2026 Humanoid Defense Robot Hackathon at the Grand Palais in Paris" src="https://github.com/user-attachments/assets/46961409-eaa6-4ad2-9076-74a260baadff">
   <br>
   <sub><i>The Robot Club Toulon team at the Grand Palais, December 4, 2026.</i></sub>
+  <br><br>
+  <a href="https://julien-dubuc.github.io/portfolio/#hackathon" target="_blank"><b>📸 Photos, video and pitch on my portfolio →</b></a>
 </div>
 
 <br>
@@ -133,7 +134,7 @@ We received the award on Adopt AI's CEO Stage from [Catherine Vautrin](https://w
   <b>🌐 Want to see more?</b><br>
   <sub>Image processing, breakwaters simulation, ABS/EBD modelling, motor control, business strategy and more are on my interactive portfolio.</sub>
   <br><br>
-  <a href="https://julien-dubuc.github.io/portfolio/" target="_blank"><img width="300" height="80" alt="See all projects on Julien Dubuc's portfolio" src="assets/btn-portfolio.svg"></a>
+  <a href="https://julien-dubuc.github.io/portfolio/" target="_blank"><img width="300" height="80" alt="See all projects on Julien Dubuc's portfolio" src="assets/btn-portfolio.png"></a>
 </div>
 
 ---
