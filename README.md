@@ -2,7 +2,7 @@
   <h1>🤖 Hi, I'm Julien Dubuc!</h1>
   <p><b>Mechatronics &amp; Robotics Engineering Student @ SeaTech · Master RISE (Intelligent Robotics &amp; Embedded Systems)</b><br><i>Humanoid locomotion · Embedded AI · Computer vision · Control · ROS · Toulon, France</i></p>
 
-  <a href="https://julien-dubuc.github.io/portfolio/" target="_blank"><img width="300" height="80" alt="Portfolio of Julien Dubuc - robotics and embedded AI projects" src="https://github.com/user-attachments/assets/9bdd69bd-5af5-4448-9660-8be04f05cc1a"></a>&nbsp;<a href="https://linkedin.com/in/julien-dubuc14" target="_blank"><img width="80" height="80" alt="Julien Dubuc on LinkedIn" src="https://github.com/user-attachments/assets/496a9353-1973-4057-ac68-4f21f80be743"></a>&nbsp;<a href="https://julien-dubuc.github.io/bibliotheque/" target="_blank"><img width="80" height="80" alt="Julien Dubuc's library - books read and summarized" src="https://github.com/user-attachments/assets/eff97a1b-96dd-4e9d-b16c-ef8ac95791d2"></a>
+  <a href="https://julien-dubuc.github.io/"><img width="80" height="80" alt="Julien Dubuc's website - home page" src="https://julien-dubuc.github.io/portfolio/android-chrome-192x192.png"></a>&nbsp;<a href="https://julien-dubuc.github.io/portfolio/"><img width="300" height="80" alt="Portfolio of Julien Dubuc - robotics and embedded AI projects" src="https://github.com/user-attachments/assets/9bdd69bd-5af5-4448-9660-8be04f05cc1a"></a>&nbsp;<a href="https://www.linkedin.com/in/julien-dubuc14/"><img width="80" height="80" alt="Julien Dubuc on LinkedIn" src="https://github.com/user-attachments/assets/496a9353-1973-4057-ac68-4f21f80be743"></a>&nbsp;<a href="https://julien-dubuc.github.io/bibliotheque/"><img width="80" height="80" alt="Julien Dubuc's library - books read and summarized" src="https://github.com/user-attachments/assets/eff97a1b-96dd-4e9d-b16c-ef8ac95791d2"></a>
 </div>
 
 ---
@@ -11,6 +11,7 @@
 Engineering student at **SeaTech** and in the **Master RISE** (University of Toulon). I build robots where software meets hardware: humanoid locomotion, embedded AI and computer vision.
 
 - 🔭 **Focus:** Robotics · Reinforcement learning · Embedded systems · Computer vision
+- 🏠 **All my sites in one place:** [julien-dubuc.github.io](https://julien-dubuc.github.io/)
 - 🌍 **Languages:** French (native) · English (B2, TOEIC 920/990) · German (A2) · Chinese (A1)
 
 ---
@@ -19,13 +20,13 @@ Engineering student at **SeaTech** and in the **Master RISE** (University of Tou
 ### 🏆 Winners of the Humanoid Defense Robot Hackathon (Navigation & Mobility), Adopt AI 2026, Grand Palais
 
 <div align="center">
-  <a href="https://www.linkedin.com/company/robot-club-toulon/" target="_blank"><img width="90" height="90" alt="Robot Club Toulon (RCT) logo" src="https://github.com/user-attachments/assets/f13f2c72-9748-42b7-b60c-3a3d563c1836"></a>
+  <a href="https://www.linkedin.com/company/robot-club-toulon/"><img width="90" height="90" alt="Robot Club Toulon (RCT) logo" src="https://github.com/user-attachments/assets/f13f2c72-9748-42b7-b60c-3a3d563c1836"></a>
   <br><br>
   <img width="720" alt="Robot Club Toulon team, winners of the Adopt AI 2026 Humanoid Defense Robot Hackathon at the Grand Palais in Paris" src="https://github.com/user-attachments/assets/46961409-eaa6-4ad2-9076-74a260baadff">
   <br>
   <sub><i>The Robot Club Toulon team at the Grand Palais, December 4, 2026.</i></sub>
   <br><br>
-  <a href="https://julien-dubuc.github.io/portfolio/#hackathon" target="_blank"><b>📸 Photos, video and pitch on my portfolio →</b></a>
+  <a href="https://julien-dubuc.github.io/portfolio/projects/hackathon/"><b>📸 Photos, demo clips and pitch on the project page →</b></a>
 </div>
 
 <br>
@@ -33,7 +34,7 @@ Engineering student at **SeaTech** and in the **Master RISE** (University of Tou
 Three days (December 2–4) of day-and-night work on one challenge: **reducing human risk in hostile and unknown environments through sovereign intelligence for robots.**
 
 - **Locomotion & mobility:** reinforcement learning in simulation (Isaac Lab and MuJoCo, sim-to-real transfer) for the **Unitree G1 EDU** humanoid: crawling, walking on all fours, getting back up, and moving while crouched.
-- **Mapping & multi-robot cooperation:** autonomous, GPS-denied mapping of the Grand Palais with the humanoid and the **Go2-W** quadruped carrying a tethered drone (onboard Lidar and visual-inertial odometry, using the club's algorithms).
+- **Mapping & multi-robot cooperation:** autonomous, GPS-denied mapping of the Grand Palais with the humanoid and the **Go2-W** quadruped carrying a tethered drone (onboard LiDAR and visual-inertial odometry, using the club's algorithms).
 - **Vision for the final:** a single robust locomotion policy for the humanoid, paired with a foot and hand pose planner, all supervised in natural language.
 
 **My contribution:** locomotion training, hardware and robot setup, and testing on the humanoid and quadruped. I also shot the photos and videos for the pitch to military personnel, executives, and defense stakeholders.
@@ -80,7 +81,7 @@ We received the award on Adopt AI's CEO Stage from [Catherine Vautrin](https://w
 
 * **Tech Stack:** `ROS`, `Python`, `Gazebo`
 * 🎯 **Challenge:** Enable a TurtleBot to navigate autonomously in an unknown environment while safely avoiding obstacles.
-* 🛠️ **Solution:** Developed a navigation stack using ROS and Python within a Gazebo simulation. Implemented a robust State Machine processing Lidar data for dynamic path planning and managing physical collisions via bumper sensors.
+* 🛠️ **Solution:** Developed a navigation stack using ROS and Python within a Gazebo simulation. Implemented a robust State Machine processing LiDAR data for dynamic path planning and managing physical collisions via bumper sensors.
 * 📈 **Impact:** Achieved reliable autonomous movement and collision avoidance, demonstrating strong proficiency in standard robotics frameworks.
 
 #### 🕹️ [Autonomous Mobile Robot Control](https://github.com/julien-dubuc/Embedded-Autonomous-Robot)
@@ -92,6 +93,13 @@ We received the award on Adopt AI's CEO Stage from [Catherine Vautrin](https://w
 * 🛠️ **Solution:** Programmed an embedded control architecture in C using MPLAB X. Configured Microchip peripherals (ADC, Timers) and managed hardware interrupts. Designed an obstacle avoidance algorithm aggregating data from 5 telemeter sensors.
 * 📈 **Impact:** Delivered a fully functional embedded system capable of real-time sensor processing and autonomous spatial awareness.
 
+#### ➕ More projects
+<sub>Click on a project to see its video and details.</sub>
+
+<details>
+<summary><b>⚙️ Rigid Pendulum Control</b> · MATLAB, Simulink, PID</summary>
+<br>
+
 #### ⚙️ [Rigid Pendulum Control](https://github.com/julien-dubuc/commande)
 
 <video src="https://github.com/user-attachments/assets/fc95e4ed-1b68-4a0f-87b7-0e531555d385" width="600" controls="controls"></video>
@@ -101,14 +109,11 @@ We received the award on Adopt AI's CEO Stage from [Catherine Vautrin](https://w
 * 🛠️ **Solution:** Modelled the DC motor in Simulink and designed controllers in simulation. Identified real-world parameters (friction, inertia, gravity torque) on the bench, then implemented and compared a position PID with a two-loop tachometric feedback on the real hardware. *(Co-developed with Timm Claverie)*.
 * 📈 **Impact:** While a standard PID failed to stabilize the physical system, the tachometric feedback successfully reached the 180° setpoint in 0.33 s with slight overshoot. Successfully quantified real-world discrepancies (e.g., 29% speed drop due to friction).
 
-#### 📊 [Financial Analysis & Site Monitoring](https://github.com/julien-dubuc/Logeo-Seine-Internship)
+</details>
 
-<video src="https://github.com/user-attachments/assets/a143fd21-5afe-4d2a-82f7-b89a90d5c784" width="600" controls="controls"></video>
-
-* **Tech Stack:** `Excel`, `Financial Analysis`, `Site Monitoring`, `Snag Tracking`, `Handover Logistics`
-* 🎯 **Challenge:** Give the Technical Department of a social housing provider a synthetic, comparable view of the costs of its recent operations (new build, renovation, acquisition/upgrade), while supporting day-to-day site monitoring through to handover to the letting agencies.
-* 🛠️ **Solution:** Built Excel dashboards and per-work-package charts (contract cost, amendments, cost per unit) across three operation types, plus summary tables covering all recent operations. Took part in site meetings (OPC, architect, trades), tracked snag resolution, and managed key labelling and access badges.
-* 📈 **Impact:** Delivered summary tables enabling project-to-project cost comparison and better cost forecasting for future operations; secured reliable preparation of handovers to the agencies, with autonomous on-site interventions (opening units, coordinating contractors, resolving an unexpected issue).
+<details>
+<summary><b>🚗 Vehicle Dynamics Simulator</b> · MATLAB App Designer</summary>
+<br>
 
 #### 🚗 [Vehicle Dynamics Simulator](https://github.com/julien-dubuc/Vehicle-Dynamics-Simulator)
 
@@ -119,6 +124,12 @@ We received the award on Adopt AI's CEO Stage from [Catherine Vautrin](https://w
 * 🛠️ **Solution:** Designed a custom simulation application using MATLAB App Designer. Implemented mathematical physics models to calculate trajectory, lateral acceleration, yaw rate, and drift across multiple scenarios (dry, wet, ice).
 * 📈 **Impact:** Provided a scalable UI to simulate rollover risks and handling characteristics for city cars, SUVs, and hovercrafts.
 
+</details>
+
+<details>
+<summary><b>🧠 AI for Hexapawn</b> · Python, reinforcement learning</summary>
+<br>
+
 #### 🧠 [AI for Hexapawn (Reinforcement Learning)](https://github.com/julien-dubuc/Hexapawn-Reinforcement-Learning)
 
 <video src="https://github.com/user-attachments/assets/7300855c-6a6c-47d1-8aae-f0546701b2e7" width="600" controls="controls"></video>
@@ -128,14 +139,44 @@ We received the award on Adopt AI's CEO Stage from [Catherine Vautrin](https://w
 * 🛠️ **Solution:** Coded a Hexapawn game engine in Python and implemented a reinforcement learning algorithm. The AI systematically recorded winning states and pruned losing branches over multiple iterations.
 * 📈 **Impact:** Achieved a model capable of perfect play. Successfully scaled the board size and generated a complete game tree for instant win-state calculation.
 
+</details>
+
+<details>
+<summary><b>📊 Financial Analysis &amp; Site Monitoring</b> · Internship at Logeo Seine</summary>
+<br>
+
+#### 📊 [Financial Analysis & Site Monitoring](https://github.com/julien-dubuc/Logeo-Seine-Internship)
+
+<video src="https://github.com/user-attachments/assets/a143fd21-5afe-4d2a-82f7-b89a90d5c784" width="600" controls="controls"></video>
+
+* **Tech Stack:** `Excel`, `Financial Analysis`, `Site Monitoring`, `Snag Tracking`, `Handover Logistics`
+* 🎯 **Challenge:** Give the Technical Department of a social housing provider a synthetic, comparable view of the costs of its recent operations (new build, renovation, acquisition/upgrade), while supporting day-to-day site monitoring through to handover to the letting agencies.
+* 🛠️ **Solution:** Built Excel dashboards and per-work-package charts (contract cost, amendments, cost per unit) across three operation types, plus summary tables covering all recent operations. Took part in site meetings (OPC, architect, trades), tracked snag resolution, and managed key labelling and access badges.
+* 📈 **Impact:** Delivered summary tables enabling project-to-project cost comparison and better cost forecasting for future operations; secured reliable preparation of handovers to the agencies, with autonomous on-site interventions (opening units, coordinating contractors, resolving an unexpected issue).
+
+</details>
+
 <br>
 
 <div align="center">
   <b>🌐 Want to see more?</b><br>
-  <sub>Image processing, breakwaters simulation, ABS/EBD modelling, motor control, business strategy and more are on my interactive portfolio.</sub>
+  <sub>Image processing, breakwaters, wave physics, scientific computing, ABS/EBD modelling, motor control and more are on my portfolio.</sub>
   <br><br>
-  <a href="https://julien-dubuc.github.io/portfolio/" target="_blank"><img width="300" height="80" alt="See all projects on Julien Dubuc's portfolio" src="assets/btn-portfolio.png"></a>
+  <a href="https://julien-dubuc.github.io/portfolio/"><img width="300" height="80" alt="See all projects on Julien Dubuc's portfolio" src="https://github.com/user-attachments/assets/9bdd69bd-5af5-4448-9660-8be04f05cc1a"></a>
 </div>
+
+---
+
+### 🎮 Try Them Online
+
+<table>
+  <tr>
+    <td width="25%" valign="top"><a href="https://julien-dubuc.github.io/robot-trading-ia/"><img alt="AI Trading Arena" src="https://julien-dubuc.github.io/img/arene.webp"></a><br><a href="https://julien-dubuc.github.io/robot-trading-ia/"><b>AI Trading Arena</b></a><br><sub>Can an open-source AI beat a monkey on the stock market?</sub></td>
+    <td width="25%" valign="top"><a href="https://julien-dubuc.github.io/budget-tracker/"><img alt="Smart Budget Tracker" src="https://julien-dubuc.github.io/img/budget.webp"></a><br><a href="https://julien-dubuc.github.io/budget-tracker/"><b>Smart Budget Tracker</b></a><br><sub>What you really have left to spend. Your data stays in your browser.</sub></td>
+    <td width="25%" valign="top"><a href="https://julien-dubuc.github.io/Deep-Sea-Vision/"><img alt="Deep Sea Vision" src="https://julien-dubuc.github.io/img/deepsea.webp"></a><br><a href="https://julien-dubuc.github.io/Deep-Sea-Vision/"><b>Deep Sea Vision</b></a><br><sub>A game where you are the AI of an underwater robot.</sub></td>
+    <td width="25%" valign="top"><a href="https://julien-dubuc.github.io/IERO-NAVIS/"><img alt="IERO NAVIS" src="https://julien-dubuc.github.io/img/iero.webp"></a><br><a href="https://julien-dubuc.github.io/IERO-NAVIS/"><b>IERO NAVIS</b></a><br><sub>A business game: one week to run a boat company.</sub></td>
+  </tr>
+</table>
 
 ---
 
